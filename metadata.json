@@ -1,0 +1,8 @@
+{
+  "name": "IntervalSession",
+  "description": "Stopwatch and swim intervals tracker across multiple lanes and different swimmers",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
